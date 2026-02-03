@@ -1,0 +1,38 @@
+.
+├── .env.dev
+├── .env.prod
+├── .gitignore
+├── HASURA.md
+├── README.md
+├── docker-compose.dev.yml
+├── docker-compose.prod.yml
+├── main.py
+├── program_tree.txt
+├── requirements.txt
+├── src
+│   ├── __init__.py
+│   ├── api
+│   │   └── v1
+│   │       ├── __init__.py
+│   │       └── endpoints.py
+│   ├── controllers
+│   │   └── __init__.py
+│   ├── core
+│   │   ├── __init__.py
+│   │   ├── config.py
+│   │   └── logging.py
+│   ├── domain
+│   │   ├── __init__.py
+│   │   ├── models.py
+│   │   └── services.py
+│   ├── infrastructure
+│   │   ├── __init__.py
+│   │   ├── hasura_client.py
+│   │   └── validator_client.py
+│   ├── logs
+│   └── services
+│       ├── __init__.py
+│       └── phone_service.py
+└── test.py
+
+9 directories, 26 files
